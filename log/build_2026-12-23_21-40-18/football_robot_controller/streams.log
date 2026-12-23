@@ -1,0 +1,23 @@
+[0.980s] Invoking command in '/home/maria-magdy/football_robot_ws/src/football_robot_controller': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/maria-magdy/football_robot_ws/build/football_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/maria-magdy/football_robot_ws/install/football_robot_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/football_robot_controller build --build-base /home/maria-magdy/football_robot_ws/build/football_robot_controller/build install --record /home/maria-magdy/football_robot_ws/build/football_robot_controller/install.log --install-scripts $base/lib/football_robot_controller --single-version-externally-managed install_data
+[1.310s] running egg_info
+[1.332s] writing ../../build/football_robot_controller/football_robot_controller.egg-info/PKG-INFO
+[1.332s] writing dependency_links to ../../build/football_robot_controller/football_robot_controller.egg-info/dependency_links.txt
+[1.332s] writing entry points to ../../build/football_robot_controller/football_robot_controller.egg-info/entry_points.txt
+[1.333s] writing requirements to ../../build/football_robot_controller/football_robot_controller.egg-info/requires.txt
+[1.333s] writing top-level names to ../../build/football_robot_controller/football_robot_controller.egg-info/top_level.txt
+[1.377s] reading manifest file '../../build/football_robot_controller/football_robot_controller.egg-info/SOURCES.txt'
+[1.378s] writing manifest file '../../build/football_robot_controller/football_robot_controller.egg-info/SOURCES.txt'
+[1.378s] running build
+[1.378s] running build_py
+[1.379s] running install
+[1.386s] running install_lib
+[1.409s] running install_data
+[1.409s] running install_egg_info
+[1.433s] removing '/home/maria-magdy/football_robot_ws/install/football_robot_controller/lib/python3.12/site-packages/football_robot_controller-0.0.0-py3.12.egg-info' (and everything under it)
+[1.434s] Copying ../../build/football_robot_controller/football_robot_controller.egg-info to /home/maria-magdy/football_robot_ws/install/football_robot_controller/lib/python3.12/site-packages/football_robot_controller-0.0.0-py3.12.egg-info
+[1.435s] running install_scripts
+[1.593s] Installing foot_trajectory script to /home/maria-magdy/football_robot_ws/install/football_robot_controller/lib/football_robot_controller
+[1.593s] Installing ik_controller script to /home/maria-magdy/football_robot_ws/install/football_robot_controller/lib/football_robot_controller
+[1.594s] Installing kick_demo script to /home/maria-magdy/football_robot_ws/install/football_robot_controller/lib/football_robot_controller
+[1.594s] writing list of installed files to '/home/maria-magdy/football_robot_ws/build/football_robot_controller/install.log'
+[1.667s] Invoked command in '/home/maria-magdy/football_robot_ws/src/football_robot_controller' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/maria-magdy/football_robot_ws/build/football_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/maria-magdy/football_robot_ws/install/football_robot_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/football_robot_controller build --build-base /home/maria-magdy/football_robot_ws/build/football_robot_controller/build install --record /home/maria-magdy/football_robot_ws/build/football_robot_controller/install.log --install-scripts $base/lib/football_robot_controller --single-version-externally-managed install_data

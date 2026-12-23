@@ -1,0 +1,30 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 100
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    left_leg_controller:
+      type: forward_command_controller/ForwardCommandController
+
+    right_leg_controller:
+      type: forward_command_controller/ForwardCommandController
+
+left_leg_controller:
+  ros__parameters:
+    joints:
+      - left_hip_roll_joint
+      - left_hip_pitch_joint
+      - left_knee_joint
+      - left_ankle_roll_joint
+    interface_name: position
+
+right_leg_controller:
+  ros__parameters:
+    joints:
+      - right_hip_roll_joint
+      - right_hip_pitch_joint
+      - right_knee_joint
+      - right_ankle_roll_joint
+    interface_name: position

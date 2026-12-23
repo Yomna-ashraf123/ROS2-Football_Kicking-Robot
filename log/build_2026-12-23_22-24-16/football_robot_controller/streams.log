@@ -1,0 +1,21 @@
+[1.375s] Invoking command in '/home/maria-magdy/football_robot_ws/build/football_robot_controller': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/maria-magdy/football_robot_ws/build/football_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/maria-magdy/football_robot_ws/install/football_robot_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/maria-magdy/football_robot_ws/build/football_robot_controller/build --no-deps symlink_data
+[1.737s] running develop
+[1.946s] running egg_info
+[1.966s] writing football_robot_controller.egg-info/PKG-INFO
+[1.966s] writing dependency_links to football_robot_controller.egg-info/dependency_links.txt
+[1.966s] writing entry points to football_robot_controller.egg-info/entry_points.txt
+[1.967s] writing requirements to football_robot_controller.egg-info/requires.txt
+[1.967s] writing top-level names to football_robot_controller.egg-info/top_level.txt
+[2.006s] reading manifest file 'football_robot_controller.egg-info/SOURCES.txt'
+[2.007s] writing manifest file 'football_robot_controller.egg-info/SOURCES.txt'
+[2.029s] running build_ext
+[2.029s] Creating /home/maria-magdy/football_robot_ws/install/football_robot_controller/lib/python3.12/site-packages/football-robot-controller.egg-link (link to .)
+[2.030s] Installing foot_trajectory script to /home/maria-magdy/football_robot_ws/install/football_robot_controller/lib/football_robot_controller
+[2.030s] Installing football_motion script to /home/maria-magdy/football_robot_ws/install/football_robot_controller/lib/football_robot_controller
+[2.031s] Installing ik_controller script to /home/maria-magdy/football_robot_ws/install/football_robot_controller/lib/football_robot_controller
+[2.031s] Installing kick_demo script to /home/maria-magdy/football_robot_ws/install/football_robot_controller/lib/football_robot_controller
+[2.031s] Installing legs_motion script to /home/maria-magdy/football_robot_ws/install/football_robot_controller/lib/football_robot_controller
+[2.031s] 
+[2.032s] Installed /home/maria-magdy/football_robot_ws/build/football_robot_controller
+[2.032s] running symlink_data
+[2.109s] Invoked command in '/home/maria-magdy/football_robot_ws/build/football_robot_controller' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/maria-magdy/football_robot_ws/build/football_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/maria-magdy/football_robot_ws/install/football_robot_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/maria-magdy/football_robot_ws/build/football_robot_controller/build --no-deps symlink_data

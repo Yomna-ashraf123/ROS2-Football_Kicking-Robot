@@ -1,0 +1,6 @@
+[console_scripts]
+foot_trajectory = football_robot_controller.foot_trajectory:main
+football_motion = football_robot_controller.football_motion:main
+ik_controller = football_robot_controller.ik_controller:main
+kick_demo = football_robot_controller.kick_demo:main
+legs_motion = football_robot_controller.legs_motion:main

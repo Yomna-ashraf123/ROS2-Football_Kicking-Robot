@@ -1,0 +1,46 @@
+[0.023s] Invoking command in '/home/maria-magdy/football_robot_ws/build/football_robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/maria-magdy/football_robot_ws/src/football_robot_description -DCMAKE_INSTALL_PREFIX=/home/maria-magdy/football_robot_ws/install/football_robot_description
+[0.295s] -- The C compiler identification is GNU 13.3.0
+[0.486s] -- The CXX compiler identification is GNU 13.3.0
+[0.532s] -- Detecting C compiler ABI info
+[0.751s] -- Detecting C compiler ABI info - done
+[0.768s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.772s] -- Detecting C compile features
+[0.773s] -- Detecting C compile features - done
+[0.797s] -- Detecting CXX compiler ABI info
+[0.968s] -- Detecting CXX compiler ABI info - done
+[0.977s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.977s] -- Detecting CXX compile features
+[0.978s] -- Detecting CXX compile features - done
+[0.992s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.181s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.360s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.518s] -- Added test 'lint_cmake' to check CMake code style
+[1.520s] -- Added test 'xmllint' to check XML markup files
+[1.523s] -- Configuring done (1.4s)
+[1.527s] -- Generating done (0.0s)
+[1.530s] -- Build files have been written to: /home/maria-magdy/football_robot_ws/build/football_robot_description
+[1.537s] Invoked command in '/home/maria-magdy/football_robot_ws/build/football_robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/maria-magdy/football_robot_ws/src/football_robot_description -DCMAKE_INSTALL_PREFIX=/home/maria-magdy/football_robot_ws/install/football_robot_description
+[1.539s] Invoking command in '/home/maria-magdy/football_robot_ws/build/football_robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/maria-magdy/football_robot_ws/build/football_robot_description -- -j8 -l8
+[1.593s] Invoked command in '/home/maria-magdy/football_robot_ws/build/football_robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/maria-magdy/football_robot_ws/build/football_robot_description -- -j8 -l8
+[1.607s] Invoking command in '/home/maria-magdy/football_robot_ws/build/football_robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/maria-magdy/football_robot_ws/build/football_robot_description
+[1.617s] -- Install configuration: ""
+[1.617s] -- Installing: /home/maria-magdy/football_robot_ws/install/football_robot_description/share/football_robot_description/urdf
+[1.618s] -- Installing: /home/maria-magdy/football_robot_ws/install/football_robot_description/share/football_robot_description/launch
+[1.618s] -- Installing: /home/maria-magdy/football_robot_ws/install/football_robot_description/share/football_robot_description/rviz
+[1.618s] -- Installing: /home/maria-magdy/football_robot_ws/install/football_robot_description/share/football_robot_description/meshes
+[1.618s] -- Installing: /home/maria-magdy/football_robot_ws/install/football_robot_description/share/ament_index/resource_index/package_run_dependencies/football_robot_description
+[1.618s] -- Installing: /home/maria-magdy/football_robot_ws/install/football_robot_description/share/ament_index/resource_index/parent_prefix_path/football_robot_description
+[1.618s] -- Installing: /home/maria-magdy/football_robot_ws/install/football_robot_description/share/football_robot_description/environment/ament_prefix_path.sh
+[1.619s] -- Installing: /home/maria-magdy/football_robot_ws/install/football_robot_description/share/football_robot_description/environment/ament_prefix_path.dsv
+[1.619s] -- Installing: /home/maria-magdy/football_robot_ws/install/football_robot_description/share/football_robot_description/environment/path.sh
+[1.619s] -- Installing: /home/maria-magdy/football_robot_ws/install/football_robot_description/share/football_robot_description/environment/path.dsv
+[1.619s] -- Installing: /home/maria-magdy/football_robot_ws/install/football_robot_description/share/football_robot_description/local_setup.bash
+[1.619s] -- Installing: /home/maria-magdy/football_robot_ws/install/football_robot_description/share/football_robot_description/local_setup.sh
+[1.619s] -- Installing: /home/maria-magdy/football_robot_ws/install/football_robot_description/share/football_robot_description/local_setup.zsh
+[1.619s] -- Installing: /home/maria-magdy/football_robot_ws/install/football_robot_description/share/football_robot_description/local_setup.dsv
+[1.619s] -- Installing: /home/maria-magdy/football_robot_ws/install/football_robot_description/share/football_robot_description/package.dsv
+[1.619s] -- Installing: /home/maria-magdy/football_robot_ws/install/football_robot_description/share/ament_index/resource_index/packages/football_robot_description
+[1.619s] -- Installing: /home/maria-magdy/football_robot_ws/install/football_robot_description/share/football_robot_description/cmake/football_robot_descriptionConfig.cmake
+[1.619s] -- Installing: /home/maria-magdy/football_robot_ws/install/football_robot_description/share/football_robot_description/cmake/football_robot_descriptionConfig-version.cmake
+[1.620s] -- Installing: /home/maria-magdy/football_robot_ws/install/football_robot_description/share/football_robot_description/package.xml
+[1.622s] Invoked command in '/home/maria-magdy/football_robot_ws/build/football_robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/maria-magdy/football_robot_ws/build/football_robot_description
